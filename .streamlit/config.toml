@@ -1,0 +1,7 @@
+# Dark wine theme
+[theme]
+base = "dark"
+backgroundColor = "#2A0A14"
+secondaryBackgroundColor = "#4A0F26"
+primaryColor = "#D9728F"
+textColor = "#F3E3DC"
